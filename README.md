@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**MervyCrisskays01/MervyCrisskays01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Développeur Fullstack
 
-Here are some ideas to get you started:
+## En recherche de défis techniques
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Développeur fullstack avec une approche pragmatique :  
+écouter, comprendre, puis construire.  
+Je valorise la simplicité efficace et la collaboration.  
+Basé à Kinshasa, RDC 
+
+---
+
+###  Stack Technique
+**JavaScript • React • Node.js • PostgreSQL • MySQL**  
+**Next.js • Express • Tailwind CSS**
+
+---
+
+### Mes Projets
+- **Portfolio** – Présentation de mes compétences  
+- **DEF** – Dispositif Electronique Fiscal  
+- **Vitacura** – Gestion de pharmacie  
+- **Billet na nga** – Application de gestion de ventes et réservations de billets
+
+---
+
+### Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/mervy-crisskays-35809328b)  
+[![Email](https://img.shields.io/badge/Email-Contacter-red)](mailto:mervydieubeni0@gmail.com)  
+Kinshasa, République Démocratique du Congo
+
